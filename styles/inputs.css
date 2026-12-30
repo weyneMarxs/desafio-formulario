@@ -1,0 +1,40 @@
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.control {
+    display: flex;
+    background: var(--input);
+    border: 1px solid var(--stroke);
+    border-radius: .5rem;
+    padding: .25rem;
+    height: 2.8125rem;
+    & .control-opt {
+        flex: 1;
+        cursor: pointer;
+        & input {
+            display: none;
+            &:checked + span {
+                background: var(--button);
+                color: var(--title);
+                font-weight: 600;
+            }
+            &:checked + span img {
+                filter: brightness(0) invert(51.6%) sepia(22.8%) saturate(1352%) hue-rotate(175.0deg) brightness(121.5%);
+            }
+            
+        }
+        & span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .375rem;
+            height: 100%;
+            border-radius: .375rem;
+            font-size: .875rem;
+            color: var(--text);
+        }
+    }
+}

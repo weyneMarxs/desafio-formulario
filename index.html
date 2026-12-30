@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTIVITE</title>
+    <link rel="stylesheet" href="styles/index.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <aside>
+            <header>
+                <img src="assets/icons/Logo.svg" alt="">
+                <h1>Festivite</h1>
+                <p>Crie um convite digital para o seu evento</p>
+            </header>
+    </aside>
+
+        <main>
+            <div class="main-content">
+                <h2>Crie seu convite</h2>
+                <form action="">
+                    <fieldset>
+                        <legend><img src="assets/icons/calender.svg" alt=""> Sobre o evento</legend>
+                        <div class="input-wrapper">
+                            <label for="event-title">Título</label>
+                            <input type="text" id="event-title" placeholder="Nome do evento">
+                        </div>
+                        <div class="grid-2">
+                            <div class="input-wrapper">
+                                <label for="start-date">Início</label>
+                                <input type="datetime" id="start-date" placeholder="DD/MM/AAAA, --:--">
+                            </div>
+                            <div class="input-wrapper">
+                                <label for="end-date">Fim</label>
+                                <input type="datetime" id="end-date" placeholder="DD/MM/AAAA, --:--">
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="input-wrapper">
+                                <label>Tipo</label>
+                                <div class="control">
+                                    <label class="control-opt">
+                                        <input type="radio" name="event-type" value="presencial" checked="">
+                                        <span><img src="assets/icons/building.svg" alt=""> Presencial</span>
+                                    </label>
+                                    <label class="control-opt">
+                                        <input type="radio" name="event-type" value="presencial" checked="">
+                                        <span><img src="assets/icons/video.svg" alt=""> Online</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="input-wrapper">
+                                <label for="event-local">Local</label>
+                                <input type="text" id="event-local" placeholder="link ou endereço">
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="evebnt-desc">Descrição</label>
+                            <textarea name="evebnt-desc" id="evebnt-desc" placeholder="Escreva sobre os detalhes do evento" rows="4"></textarea>
+                        </div class="input-wrapper">
+                    </fieldset>
+                    <fieldset>
+                        <legend><img src="assets/icons/paintbrush.svg" alt="">Personalização</legend>
+                        <div class="input-wrapper">
+                            <label> Cor principal</label>
+                            <div class="color-picker">
+                                <label class="color-dot" style="--color: #59B2FF">
+                                    <input type="radio" name="main-color" value="#59B2FF">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #6A59FF">
+                                    <input type="radio" name="main-color" value="#6A59FF">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #B259FF">
+                                    <input type="radio" name="main-color" value="#B259FF">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #FF59F9">
+                                    <input type="radio" name="main-color" value="#FF59F9">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #FF598B">
+                                    <input type="radio" name="main-color" value="#FF598B">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #FF5959">
+                                    <input type="radio" name="main-color" value="#FF5959">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #FF8B59">
+                                    <input type="radio" name="main-color" value="#FF8B59">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #FFCD59">
+                                    <input type="radio" name="main-color" value="#FFCD59">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #E1FF59">
+                                    <input type="radio" name="main-color" value="#E1FF59">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #59FF91">
+                                    <input type="radio" name="main-color" value="#59FF91">
+                                    <span></span>
+                                </label>
+                                <label class="color-dot" style="--color: #59FFF9">
+                                    <input type="radio" name="main-color" value="#59FFF9">
+                                    <span></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label>Tema do evento</label>
+                            <div class="themes">
+                                <label class="card">
+                                    <input type="radio" name="theme" value="aniversario" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1577998474517-7eeeed4e448a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Aniversário">
+                                        <span>Aniversário</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="infantil" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1531956531700-dc0ee0f1f9a5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Infantil">
+                                        <span>Infantil</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="formatura" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1636231945376-3d40fdcbc462?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Formatura">
+                                        <span>Formatura</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="casamento" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Casamento">
+                                        <span>Casamento</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="cha-de-bebe" checked>
+                                    <div class="card-content">
+                                        <img src="https://plus.unsplash.com/premium_photo-1710503745355-5305f5247d46?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Chá de bebê">
+                                        <span>Chá de bebê</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="cha-de-panela" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1556910096-6f5e72db6803?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Chá de panela">
+                                        <span>Chá de panela</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="carnaval" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1742541922679-95cc82ba6c7d?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Carvanal">
+                                        <span>Carvanal</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="pascoa" checked>
+                                    <div class="card-content">
+                                        <img src="https://plus.unsplash.com/premium_photo-1677606179805-65a7342e9ab1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Páscoa">
+                                        <span>Páscoa</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="sao-joao" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1794264474151-b10ec0fa4133?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="São joão">
+                                        <span>São joão</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="halloween" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1477516561410-f0b5dd8319e4?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Halloween">
+                                        <span>Halloween</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="natal" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1765911524694-9903950a52ae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Natal">
+                                        <span>Natal</span>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="theme" value="outro" checked>
+                                    <div class="card-content">
+                                        <img src="https://images.unsplash.com/photo-1628336707631-68131ca720c3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Outro">
+                                        <span>Outro</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="grid-toggle-file">
+                            <div class="input-wrapper">
+                                <label>Estilo</label>
+                                <label class="switch">
+                                    <input type="checkbox" >
+                                    <span class="toggle"></span>
+                                    <span id="toggle-theme">Escuro</span>
+                                </label>
+                            </div>
+                            <div class="input-wrapper">
+                                <label>Foto da capa</label>
+                                <div class="upload">
+                                    <label for="cover-file" class="btn-upload">
+                                        <img src="assets/icons/upload.svg" alt="">
+                                        Selecionar
+                                    </label>
+                                    <input type="file" id="cover-file" hidden>
+                                    <span id="file-name">Nenhum arquivo selecionado</span>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

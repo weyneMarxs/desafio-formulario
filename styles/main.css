@@ -1,0 +1,13 @@
+main {
+    flex: 1;
+    background: var(--bg-form);
+    border-radius: .75rem;
+    padding: 4rem 5rem;
+    & .main-content {
+        max-width: 35rem;
+        margin: 0 auto;
+        & h2 {
+            margin-bottom: 2.25rem;
+        }
+    }
+}

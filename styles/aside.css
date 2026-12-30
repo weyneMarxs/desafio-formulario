@@ -1,0 +1,27 @@
+aside{
+    width: 25rem;
+    /* position: sticky; */
+    height: calc(100vh - 2.5rem);
+    border-radius: .75rem;
+    overflow: hidden;
+    background-image: url(../assets/images/Background.png);
+    background-size: cover;
+    background-position: center;
+    padding: 2rem;
+    & header img {
+        width: 2.875rem;
+        height: 3rem;
+        margin-bottom: .75rem;
+    }
+    & header h1 {
+        font: 400 2.5rem/1.2 'Leckerli One', cursive;
+        color: var(--pink);
+        margin-bottom: .75rem;
+    }
+    & header p {
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.2;
+        color: var(--text);
+    }
+}
