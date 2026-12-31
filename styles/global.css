@@ -35,7 +35,15 @@ body {
     margin: 0 auto;
     padding: 1.25rem;
 }
-
+a {
+    text-decoration: none;
+    color: var(--blue);
+    font-weight: 600;
+    font-size: .875rem;
+}
+a:hover {
+    text-decoration: underline;
+}
 input[type='text'],
 input[type='email'],
 input[type='tel'],
@@ -73,6 +81,25 @@ fieldset{
     gap: 1rem;
 }
 
+.send-btn {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    background: var(--blue);
+    border: none;
+    color: #FFFFFF;
+    margin-block: 3rem;
+    margin-left: auto;
+    padding: .8125rem 1.25rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    transition: all .2s ease;
+    &:hover {
+        background: var(--blue-dark);
+    }
+
+}
+
 legend {
     font-family: 'Baloo 2', sans-serif;
     font-size: 1.125rem;
@@ -104,4 +131,37 @@ h2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
+}
+
+.erro {
+    display: none;
+    align-items: center;
+    gap: .5rem;
+    font-size: .75rem;
+    color: var(--alert);
+    & img {
+        width: 1rem;
+        height: 1rem;
+    }
+}
+#event-title:user-invalid,
+#start-date:user-invalid,
+#end-date:user-invalid,
+#event-local:user-invalid,
+#event-desc:user-invalid,
+#name:user-invalid,
+#phone:user-invalid,
+#email:user-invalid {
+    border-color: var(--alert);
+}
+
+#event-title:user-invalid + .erro,
+#start-date:user-invalid + .erro,
+#end-date:user-invalid + .erro,
+#event-local:user-invalid + .erro,
+#event-desc:user-invalid + .erro,
+#name:user-invalid + .erro,
+#phone:user-invalid + .erro,
+#email:user-invalid + .erro {
+    display: flex;
 }

@@ -18,26 +18,29 @@
                 <h1>Festivite</h1>
                 <p>Crie um convite digital para o seu evento</p>
             </header>
-    </aside>
+        </aside>
 
         <main>
             <div class="main-content">
                 <h2>Crie seu convite</h2>
-                <form action="">
+                <form action="#" method="get">
                     <fieldset>
                         <legend><img src="assets/icons/calender.svg" alt=""> Sobre o evento</legend>
                         <div class="input-wrapper">
                             <label for="event-title">Título</label>
-                            <input type="text" id="event-title" placeholder="Nome do evento">
+                            <input type="text" id="event-title" placeholder="Nome do evento" required>
+                            <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
                         </div>
                         <div class="grid-2">
                             <div class="input-wrapper">
                                 <label for="start-date">Início</label>
-                                <input type="datetime" id="start-date" placeholder="DD/MM/AAAA, --:--">
+                                <input type="datetime" id="start-date" placeholder="DD/MM/AAAA, --:--" required>
+                                <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
                             </div>
                             <div class="input-wrapper">
                                 <label for="end-date">Fim</label>
-                                <input type="datetime" id="end-date" placeholder="DD/MM/AAAA, --:--">
+                                <input type="datetime" id="end-date" placeholder="DD/MM/AAAA, --:--" required>
+                                <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
                             </div>
                         </div>
                         <div class="grid-2">
@@ -45,24 +48,26 @@
                                 <label>Tipo</label>
                                 <div class="control">
                                     <label class="control-opt">
-                                        <input type="radio" name="event-type" value="presencial" checked="">
+                                        <input type="radio" name="event-type" value="presencial" checked>
                                         <span><img src="assets/icons/building.svg" alt=""> Presencial</span>
                                     </label>
                                     <label class="control-opt">
-                                        <input type="radio" name="event-type" value="presencial" checked="">
+                                        <input type="radio" name="event-type" value="presencial">
                                         <span><img src="assets/icons/video.svg" alt=""> Online</span>
                                     </label>
                                 </div>
                             </div>
                             <div class="input-wrapper">
                                 <label for="event-local">Local</label>
-                                <input type="text" id="event-local" placeholder="link ou endereço">
+                                <input type="text" id="event-local" placeholder="link ou endereço" required>
+                                <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
                             </div>
                         </div>
                         <div class="input-wrapper">
-                            <label for="evebnt-desc">Descrição</label>
-                            <textarea name="evebnt-desc" id="evebnt-desc" placeholder="Escreva sobre os detalhes do evento" rows="4"></textarea>
-                        </div class="input-wrapper">
+                            <label for="event-desc">Descrição</label>
+                            <textarea name="event-desc" id="event-desc" placeholder="Escreva sobre os detalhes do evento" rows="4" required></textarea>
+                            <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
+                        </div>
                     </fieldset>
                     <fieldset>
                         <legend><img src="assets/icons/paintbrush.svg" alt="">Personalização</legend>
@@ -119,7 +124,7 @@
                             <label>Tema do evento</label>
                             <div class="themes">
                                 <label class="card">
-                                    <input type="radio" name="theme" value="aniversario" checked>
+                                    <input type="radio" name="theme" value="aniversario">
                                     <div class="card-content">
                                         <img src="https://images.unsplash.com/photo-1577998474517-7eeeed4e448a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Aniversário">
                                         <span>Aniversário</span>
@@ -198,7 +203,7 @@
                                 <label class="card">
                                     <input type="radio" name="theme" value="outro" checked>
                                     <div class="card-content">
-                                        <img src="https://images.unsplash.com/photo-1628336707631-68131ca720c3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Outro">
+                                        <img src="https://images.unsplash.com/photo-1628336707631-68131ca720c3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Outro" checked>
                                         <span>Outro</span>
                                     </div>
                                 </label>
@@ -208,9 +213,8 @@
                             <div class="input-wrapper">
                                 <label>Estilo</label>
                                 <label class="switch">
-                                    <input type="checkbox" >
+                                    <input type="checkbox" aria-label="Escuro">
                                     <span class="toggle"></span>
-                                    <span id="toggle-theme">Escuro</span>
                                 </label>
                             </div>
                             <div class="input-wrapper">
@@ -226,6 +230,48 @@
                             </div>
                         </div>
                     </fieldset>
+                    <fieldset>
+                        <legend>
+                            <img src="assets/icons/contact.svg" alt="">
+                            Dados para contato
+                        </legend>
+                        <div class="input-wrapper">
+                            <label for="name">Nome</label>
+                            <input type="text" placeholder="Nome completo" id="name" required>
+                            <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
+                        </div>
+                        <div class="grid-2">
+                            <div class="input-wrapper">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" placeholder="exemplo@email.com" required>
+                                <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
+                            </div>
+                            <div class="input-wrapper">
+                                <label for="phone">Telefone</label>
+                                <input type="tel" id="phone" placeholder="(99) 99999-9999" required>
+                                <p class="erro"><img src="assets/icons/circle-alert.svg" alt="">Campo obrigatório</p>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <div class="form-terms">
+                        <label for="">
+                            <input type="checkbox" name="terms" checked required>
+                            <span>Li e concordo com os <a href="#">Termos e Condições</a> e com as <a href="#"> Políticas de privacidade</a></span>
+                        </label>
+                        <label>
+                            <input type="checkbox">
+                            <span>Aceito receber atualizações e promoções por e-mail</span>
+                        </label>
+                        <label>
+                            <input type="checkbox">
+                            <span>Aceito receber atualizações e promoções por SMS</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="send-btn">
+                        <img src="assets/icons/ticket.svg" alt="">
+                        Gerar convite
+                    </button>
                 </form>
             </div>
         </main>

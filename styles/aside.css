@@ -1,6 +1,7 @@
 aside{
     width: 25rem;
-    /* position: sticky; */
+    position: sticky;
+    top: 1.25rem;
     height: calc(100vh - 2.5rem);
     border-radius: .75rem;
     overflow: hidden;
